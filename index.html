@@ -29,7 +29,7 @@
     /* 甜美粉嫩波點背景 */
     body {
       background-color: #fff5f7;
-      background-image: radial-gradient(#f9a8d4 1px, transparent 1px);
+      background-image: radial-gradient(#ffd1dc 1.25px, transparent 1.25px);
       background-size: 24px 24px;
       min-height: 100vh;
     }
@@ -66,24 +66,6 @@
       100% { transform: rotate(360deg); }
     }
 
-    /* 頂部置頂顯眼卡：戴家幫陪玩 (電競青藍紫桃流光) */
-    .card-hero-stream {
-      box-shadow: 0 12px 32px -4px rgba(217, 70, 239, 0.28), 0 0 18px rgba(6, 182, 212, 0.22);
-    }
-    .card-hero-stream::before {
-      background: conic-gradient(
-        from 0deg,
-        #06b6d4 0deg,
-        #a855f7 60deg,
-        #f43f5e 120deg,
-        #ffffff 160deg,
-        #06b6d4 200deg,
-        #a855f7 260deg,
-        #ffffff 320deg,
-        #06b6d4 360deg
-      );
-    }
-
     /* 1. IG：粉紅常駐滿光 + 濃郁草莓霓虹流光 */
     .card-ig-stream {
       box-shadow: 0 10px 24px -6px rgba(255, 45, 122, 0.28), 0 0 12px rgba(255, 45, 122, 0.15);
@@ -101,26 +83,43 @@
       );
     }
 
-    /* 2. TikTok：雙流光黑曜／銀石墨雷射光束 (加強對比與雙光軌) */
+    /* 2. TikTok：雙流光黑曜／銀石墨雷射光束 */
     .card-tiktok-stream {
-      box-shadow: 0 10px 26px -4px rgba(15, 23, 42, 0.35), 0 0 16px rgba(71, 85, 105, 0.25);
+      box-shadow: 0 10px 24px -6px rgba(71, 85, 105, 0.28), 0 0 14px rgba(100, 116, 139, 0.18);
     }
     .card-tiktok-stream::before {
       background: conic-gradient(
         from 0deg,
         #09090b 0deg,
-        #52525b 45deg,
-        #f4f4f5 90deg,
-        #18181b 135deg,
-        #09090b 180deg,
-        #3f3f46 225deg,
-        #ffffff 270deg,
-        #18181b 315deg,
+        #52525b 55deg,
+        #f8fafc 95deg,
+        #09090b 135deg,
+        #27272a 180deg,
+        #52525b 235deg,
+        #f8fafc 275deg,
+        #09090b 315deg,
         #09090b 360deg
       );
     }
 
-    /* 3. Twitch：薰衣草紫羅蘭流光 */
+    /* 3. Discord：長春花藍雙光軌流光 */
+    .card-discord-stream {
+      box-shadow: 0 10px 24px -6px rgba(114, 137, 218, 0.3), 0 0 14px rgba(114, 137, 218, 0.18);
+    }
+    .card-discord-stream::before {
+      background: conic-gradient(
+        from 0deg,
+        #5865F2 0deg,
+        #8ea1e1 60deg,
+        #ffffff 100deg,
+        #5865F2 140deg,
+        #7289da 220deg,
+        #ffffff 280deg,
+        #5865F2 360deg
+      );
+    }
+
+    /* 4. Twitch：薰衣草紫羅蘭流光 */
     .card-twitch-stream {
       box-shadow: 0 10px 24px -6px rgba(168, 85, 247, 0.3), 0 0 14px rgba(168, 85, 247, 0.18);
     }
@@ -185,8 +184,9 @@
       </h1>
 
       <!-- 歡迎詞 -->
-      <p class="mt-2 text-xs sm:text-sm font-medium text-pink-600/90 tracking-wide max-w-lg px-4">
-        歡迎各位殼貝 可以點點陪玩幫貝殼繳房租 或 追蹤ig看更多笨蛋日常♡
+      <p class="mt-2 text-xs sm:text-sm font-medium text-pink-600/90 tracking-wide max-w-lg px-4 leading-relaxed">
+        歡迎各位殼貝 可以加群組一起玩 或 追蹤ig看更多笨蛋日常♡<br>
+        主要打一般娛樂場特戰
       </p>
 
       <!-- 標籤區 -->
@@ -195,96 +195,78 @@
           🌸 笨蛋日常
         </span>
         <span class="px-3 py-1 rounded-full bg-white/95 border border-pink-200 text-rose-500 shadow-sm flex items-center gap-1.5">
-          🎯 主要打一般娛樂場特戰
+          🎯 特戰英豪
         </span>
-        <span class="px-3 py-1 rounded-full bg-white/95 border border-pink-200 text-pink-700 shadow-sm flex items-center gap-1.5 font-mono">
-          🍰 back00001234
+        <span class="px-3 py-1 rounded-full bg-white/95 border border-pink-200 text-emerald-600 shadow-sm flex items-center gap-1.5">
+          🟢 在線亂打
         </span>
       </div>
     </header>
 
     <!-- ======================================================== -->
-    <!-- ⭐ 置頂最顯眼 VIP 卡片：戴家幫陪玩 (Hero Feature Card) ⭐ -->
+    <!-- 四卡排列區：1. Discord  2. 哀居  3. 抖音  4. 圖奇 -->
     <!-- ======================================================== -->
-    <section class="w-full max-w-5xl mb-7">
-      <div class="stream-glow-card card-hero-stream">
-        <div class="card-inner-surface p-5 sm:p-6 bg-gradient-to-br from-white via-white to-pink-50/40">
-          
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-            
-            <!-- 左側：標題、副標、狀態、標籤 -->
-            <div class="flex items-start gap-4">
-              <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br from-cyan-400 via-indigo-500 to-fuchsia-500 p-0.5 shadow-md flex-shrink-0 flex items-center justify-center">
-                <div class="w-full h-full bg-slate-900 rounded-[14px] flex items-center justify-center text-2xl sm:text-3xl">
-                  🎮
-                </div>
-              </div>
+    <main class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 w-full max-w-6xl">
 
-              <div>
-                <div class="flex flex-wrap items-center gap-2 mb-1.5">
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold text-fuchsia-600 bg-fuchsia-50 border border-fuchsia-200">
-                    <span class="relative flex h-2 w-2">
-                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-fuchsia-400 opacity-75"></span>
-                      <span class="relative inline-flex rounded-full h-2 w-2 bg-fuchsia-500"></span>
-                    </span>
-                    <span>🔥 熱門推薦陪玩</span>
-                  </span>
-                  <span class="text-xs font-semibold text-slate-400 font-mono">daisquad.com</span>
-                </div>
+      <!-- ================= 1. DISCORD 卡片 ================= -->
+      <div class="stream-glow-card card-discord-stream">
+        <div class="card-inner-surface p-5">
+          <div>
+            <!-- 狀態膠囊 -->
+            <div class="flex items-center justify-between mb-4">
+              <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-bold text-[#5865F2] bg-[#eef2ff] border border-indigo-200 shadow-sm">
+                <span class="relative flex h-2 w-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-[#5865F2]"></span>
+                </span>
+                <span>💬 殼貝專屬群</span>
+              </span>
 
-                <h2 class="text-lg sm:text-xl font-black text-slate-800 flex items-center gap-1.5 tracking-tight">
-                  戴家幫陪玩
-                  <span class="text-base text-pink-500">⚡</span>
-                </h2>
-
-                <p class="text-xs sm:text-sm font-medium text-slate-600 mt-1">
-                  想開心找陪玩・想上分找打手 ⚡ 今晚缺隊友直接開局
-                </p>
-
-                <!-- 遊戲標籤徽章 -->
-                <div class="flex flex-wrap gap-1.5 mt-2.5">
-                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-rose-50 text-rose-600 border border-rose-200">特戰英豪</span>
-                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-pink-100 text-pink-700 border border-pink-300">🎯 主要打一般娛樂場特戰</span>
-                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-50 text-amber-600 border border-amber-200">APEX</span>
-                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-blue-50 text-blue-600 border border-blue-200">英雄聯盟</span>
-                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-50 text-emerald-600 border border-emerald-200">三角洲行動</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- 右側：大尺寸高亮預約按鈕 -->
-            <div class="flex flex-col sm:flex-row md:flex-col items-stretch sm:items-center md:items-end justify-center gap-2 flex-shrink-0">
-              <a 
-                href="https://daisquad.com/" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                class="px-6 py-3 rounded-2xl bg-gradient-to-r from-pink-500 via-rose-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-extrabold text-sm tracking-wider shadow-md hover:shadow-lg transition-all transform active:scale-95 flex items-center justify-center gap-2"
-              >
-                <span>🔥 立即預約陪玩師 ↗</span>
-              </a>
               <button 
-                onclick="copyLink('https://daisquad.com/', '戴家幫官網連結已複製 ♡')"
-                class="text-xs font-semibold text-slate-400 hover:text-slate-600 transition flex items-center justify-center gap-1 py-1 px-2 rounded-lg hover:bg-slate-100"
+                onclick="copyLink('https://discord.gg/uvfjk4fJEy', 'Discord 邀請連結已複製 ♡')" 
+                class="text-indigo-400 hover:text-indigo-600 p-1 rounded-full hover:bg-indigo-50 transition active:scale-90" 
+                title="複製連結"
               >
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
                 </svg>
-                複製官網連結
               </button>
             </div>
 
+            <!-- 圖示與暱稱 -->
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-12 h-12 p-2.5 rounded-2xl bg-[#5865F2] shadow-md flex-shrink-0 flex items-center justify-center">
+                <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24">
+                  <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
+                </svg>
+              </div>
+              <div class="overflow-hidden">
+                <h3 class="text-sm sm:text-base font-bold text-slate-800 truncate">𝒄𝒐𝒎𝒆 𝑩𝑨𝑪𝑲 𝒕𝒐 𝒎𝒆 ♡</h3>
+                <span class="text-xs font-semibold text-indigo-500 font-mono">discord.gg/uvfjk4fJEy</span>
+              </div>
+            </div>
+
+            <!-- 純色簡介小框框 -->
+            <div class="bg-[#eef2ff] rounded-2xl p-3.5 mb-4 border border-indigo-200/80 min-h-[78px] flex items-center justify-center">
+              <p class="text-xs sm:text-sm font-medium text-[#7289da] tracking-wide text-center">
+                玩得開心就好ㄛ 殼貝們
+              </p>
+            </div>
           </div>
 
+          <!-- 淺一度長春花藍按鈕 -->
+          <a 
+            href="https://discord.gg/uvfjk4fJEy" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="w-full py-2.5 px-3 rounded-2xl bg-[#7289da] hover:bg-[#5f76c9] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow-md transition flex items-center justify-center gap-1.5 active:scale-95"
+          >
+            <span>💙 加入 Discord 伺服器 ↗</span>
+          </a>
         </div>
       </div>
-    </section>
 
-    <!-- ======================================================== -->
-    <!-- 三卡排列區：1. 哀居  2. 抖音  3. 圖奇 (響應式 3 欄) -->
-    <!-- ======================================================== -->
-    <main class="grid grid-cols-1 md:grid-cols-3 gap-5 w-full max-w-5xl">
-
-      <!-- ================= 1. INSTAGRAM 卡片 ================= -->
+      <!-- ================= 2. INSTAGRAM 卡片 ================= -->
       <div class="stream-glow-card card-ig-stream">
         <div class="card-inner-surface p-5">
           <div>
@@ -345,7 +327,7 @@
         </div>
       </div>
 
-      <!-- ================= 2. TIKTOK 卡片 ================= -->
+      <!-- ================= 3. TIKTOK 卡片 ================= -->
       <div class="stream-glow-card card-tiktok-stream">
         <div class="card-inner-surface p-5">
           <div>
@@ -403,7 +385,7 @@
         </div>
       </div>
 
-      <!-- ================= 3. TWITCH 卡片 ================= -->
+      <!-- ================= 4. TWITCH 卡片 ================= -->
       <div class="stream-glow-card card-twitch-stream">
         <div class="card-inner-surface p-5">
           <div>
