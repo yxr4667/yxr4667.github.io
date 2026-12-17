@@ -4,21 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡ | 專屬傳送門</title>
-  
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Zen Maru Gothic, Plus Jakarta Sans, Noto Sans TC -->
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"Zen Maru Gothic"', '"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            sans: ['"Zen Maru Gothic"', '"Plus Jakarta Sans"', 'sans-serif'],
+            cursive: ['"Alex Brush"', 'cursive'],
           }
         }
       }
@@ -26,28 +27,28 @@
   </script>
 
   <style>
-    /* 甜美粉嫩波點背景 */
+    /* 甜美草莓粉嫩波點背景 */
     body {
       background-color: #fff5f7;
       background-image: radial-gradient(#ffd1dc 1.25px, transparent 1.25px);
       background-size: 24px 24px;
       min-height: 100vh;
+      -webkit-tap-highlight-color: transparent;
     }
 
-    /* =========================================================
-       奔馳旋轉流線邊框系統 (Flowing Border Beams)
-       ========================================================= */
+    /* 同步 3.5 秒旋轉雙光軌邊框系統 */
     .stream-glow-card {
       position: relative;
-      border-radius: 28px;
+      border-radius: 25px;
       padding: 3px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
     }
+
     .stream-glow-card:hover {
-      transform: translateY(-6px) scale(1.01);
+      transform: translateY(-5px);
     }
 
     .stream-glow-card::before {
@@ -66,100 +67,108 @@
       100% { transform: rotate(360deg); }
     }
 
-    /* 1. IG：粉紅常駐滿光 + 濃郁草莓霓虹流光 */
+    /* 1. Discord：長春花藍雙光軌 */
+    .card-discord-stream {
+      box-shadow: 0 10px 24px -6px rgba(114, 137, 218, 0.28);
+    }
+    .card-discord-stream::before {
+      background: conic-gradient(
+        from 0deg,
+        #7289da 0deg,
+        #a5b4fc 60deg,
+        #ffffff 100deg,
+        #7289da 140deg,
+        #7289da 180deg,
+        #a5b4fc 240deg,
+        #ffffff 280deg,
+        #7289da 320deg,
+        #7289da 360deg
+      );
+    }
+
+    /* 2. Spotify：薄荷翡翠綠雙光軌 */
+    .card-spotify-stream {
+      box-shadow: 0 10px 24px -6px rgba(30, 215, 96, 0.25);
+    }
+    .card-spotify-stream::before {
+      background: conic-gradient(
+        from 0deg,
+        #1ed760 0deg,
+        #6ee7b7 60deg,
+        #ffffff 100deg,
+        #1ed760 140deg,
+        #1ed760 180deg,
+        #6ee7b7 240deg,
+        #ffffff 280deg,
+        #1ed760 320deg,
+        #1ed760 360deg
+      );
+    }
+
+    /* 3. Instagram：草莓玫瑰粉雙光軌 */
     .card-ig-stream {
-      box-shadow: 0 10px 24px -6px rgba(255, 45, 122, 0.28), 0 0 12px rgba(255, 45, 122, 0.15);
+      box-shadow: 0 10px 24px -6px rgba(251, 113, 133, 0.28);
     }
     .card-ig-stream::before {
       background: conic-gradient(
         from 0deg,
-        #ff2d7a 0deg,
-        #ff85b3 60deg,
+        #fb7185 0deg,
+        #fda4af 60deg,
         #ffffff 100deg,
-        #ff2d7a 140deg,
-        #ff6699 220deg,
+        #fb7185 140deg,
+        #fb7185 180deg,
+        #fda4af 240deg,
         #ffffff 280deg,
-        #ff2d7a 360deg
+        #fb7185 320deg,
+        #fb7185 360deg
       );
     }
 
-    /* 2. TikTok：雙流光黑曜／銀石墨雷射光束 */
+    /* 4. TikTok：高對比黑曜銀石墨雙光軌 (0deg 與 180deg) */
     .card-tiktok-stream {
-      box-shadow: 0 10px 24px -6px rgba(71, 85, 105, 0.28), 0 0 14px rgba(100, 116, 139, 0.18);
+      box-shadow: 0 10px 24px -6px rgba(82, 82, 91, 0.28);
     }
     .card-tiktok-stream::before {
       background: conic-gradient(
         from 0deg,
         #09090b 0deg,
         #52525b 55deg,
-        #f8fafc 95deg,
+        #e4e4e7 95deg,
         #09090b 135deg,
-        #27272a 180deg,
+        #09090b 180deg,
         #52525b 235deg,
-        #f8fafc 275deg,
+        #e4e4e7 275deg,
         #09090b 315deg,
         #09090b 360deg
       );
     }
 
-    /* 3. Discord：長春花藍雙光軌流光 */
-    .card-discord-stream {
-      box-shadow: 0 10px 24px -6px rgba(114, 137, 218, 0.3), 0 0 14px rgba(114, 137, 218, 0.18);
-    }
-    .card-discord-stream::before {
-      background: conic-gradient(
-        from 0deg,
-        #5865F2 0deg,
-        #8ea1e1 60deg,
-        #ffffff 100deg,
-        #5865F2 140deg,
-        #7289da 220deg,
-        #ffffff 280deg,
-        #5865F2 360deg
-      );
-    }
-
-    /* 4. Twitch：薰衣草紫羅蘭流光 */
+    /* 5. Twitch：薰衣草紫雙光軌 */
     .card-twitch-stream {
-      box-shadow: 0 10px 24px -6px rgba(168, 85, 247, 0.3), 0 0 14px rgba(168, 85, 247, 0.18);
+      box-shadow: 0 10px 24px -6px rgba(168, 85, 247, 0.28);
     }
     .card-twitch-stream::before {
       background: conic-gradient(
         from 0deg,
-        #9333ea 0deg,
-        #c084fc 60deg,
+        #a855f7 0deg,
+        #d8b4fe 60deg,
         #ffffff 100deg,
-        #9333ea 140deg,
-        #a855f7 220deg,
+        #a855f7 140deg,
+        #a855f7 180deg,
+        #d8b4fe 240deg,
         #ffffff 280deg,
-        #9333ea 360deg
+        #a855f7 320deg,
+        #a855f7 360deg
       );
     }
 
-    /* 5. Spotify：清新薄荷翡翠綠流光 */
-    .card-spotify-stream {
-      box-shadow: 0 10px 24px -6px rgba(16, 185, 129, 0.28), 0 0 14px rgba(52, 211, 153, 0.18);
-    }
-    .card-spotify-stream::before {
-      background: conic-gradient(
-        from 0deg,
-        #10b981 0deg,
-        #6ee7b7 60deg,
-        #ffffff 100deg,
-        #10b981 140deg,
-        #34d399 220deg,
-        #ffffff 280deg,
-        #10b981 360deg
-      );
-    }
-
-    /* 統一純白卡面底層 */
+    /* 純白卡片底座 */
     .card-inner-surface {
       position: relative;
       z-index: 1;
       width: 100%;
       height: 100%;
-      border-radius: 25px;
+      border-radius: 22px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
@@ -167,82 +176,89 @@
     }
   </style>
 </head>
-<body class="font-sans antialiased text-slate-700 flex flex-col justify-between min-h-screen relative selection:bg-pink-300 selection:text-white">
+<body class="font-sans antialiased text-slate-700 flex flex-col justify-between min-h-screen selection:bg-pink-300 selection:text-white">
 
   <!-- 主內容容器 -->
-  <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 relative z-10 flex-grow flex flex-col items-center">
+  <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 flex-grow flex flex-col items-center">
 
-    <!-- 頂部頭貼與標題區 -->
-    <header class="text-center mb-6 sm:mb-8 flex flex-col items-center">
-      <div class="relative group mb-3">
-        <!-- 旋轉微光波紋 -->
-        <div class="absolute -inset-2 bg-gradient-to-r from-pink-300 via-rose-300 to-purple-300 rounded-full blur-md opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
-        
-        <!-- 頭貼外框 (個人照片 avatar.jpg) -->
+    <!-- 頂部個人頭像與歡迎介紹 -->
+    <header class="text-center mb-8 sm:mb-10 flex flex-col items-center">
+      <div class="relative group mb-3.5">
+        <!-- 外層粉紫柔光 -->
+        <div class="absolute -inset-2 bg-gradient-to-r from-pink-300 via-rose-300 to-purple-300 rounded-full blur-md opacity-80 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+
+        <!-- 圓形個人照片框 -->
         <div class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border-2 border-pink-200 shadow-lg overflow-hidden bg-pink-50 flex items-center justify-center">
-          <img src="avatar.jpg" 
-               alt="Avatar" 
-               class="w-full h-full object-cover"
-               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <!-- 備用文字 (若沒上傳 avatar.jpg 時自動展示) -->
-          <div class="hidden w-full h-full items-center justify-center font-bold text-pink-400 text-lg">
+          <img
+            src="avatar.jpg"
+            alt="貝殼頭像"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          >
+          <!-- 備用文字 -->
+          <div class="hidden w-full h-full items-center justify-center font-extrabold text-pink-400 text-lg tracking-wider">
             YN ♡
           </div>
         </div>
 
-        <!-- 可愛小草莓吊飾 -->
-        <span class="absolute bottom-0 right-0 text-xl sm:text-2xl filter drop-shadow hover:scale-125 transition-transform cursor-pointer">🍓</span>
+        <!-- 右下角小草莓吊飾 -->
+        <span class="absolute bottom-0 right-0 text-xl sm:text-2xl filter drop-shadow hover:scale-125 transition-transform cursor-pointer select-none">🍓</span>
       </div>
 
-      <!-- 主暱稱 -->
-      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight bg-gradient-to-r from-pink-500 via-rose-400 to-purple-500 bg-clip-text text-transparent flex items-center justify-center gap-2">
+      <!-- 主標題 -->
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-pink-500 tracking-wide drop-shadow-sm flex items-center justify-center gap-1.5">
         貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡
-        <span class="text-xl sm:text-2xl animate-bounce">✨</span>
       </h1>
 
-      <!-- 歡迎詞 -->
-      <p class="mt-2 text-xs sm:text-sm font-medium text-pink-600/90 tracking-wide max-w-lg px-4 leading-relaxed">
-        歡迎各位殼貝 可以加群組一起玩 或 追蹤ig看更多笨蛋日常♡<br>
-        主要打一般娛樂場特戰
+      <!-- 歡迎副標題 -->
+      <p class="mt-2 text-xs sm:text-sm font-semibold text-pink-500/90 tracking-wide max-w-md px-2 leading-relaxed">
+        歡迎各位殼貝 可以加群組一起玩 或 追蹤ig看更多笨蛋日常♡
       </p>
 
-      <!-- 標籤區 -->
-      <div class="flex flex-wrap justify-center gap-2 mt-3 text-xs font-semibold">
-        <span class="px-3 py-1 rounded-full bg-white/95 border border-pink-200 text-pink-600 shadow-sm flex items-center gap-1.5">
-          🌸 笨蛋日常
-        </span>
-        <span class="px-3 py-1 rounded-full bg-white/95 border border-pink-200 text-rose-500 shadow-sm flex items-center gap-1.5">
-          🎯 特戰英豪
-        </span>
-        <span class="px-3 py-1 rounded-full bg-white/95 border border-pink-200 text-emerald-600 shadow-sm flex items-center gap-1.5">
-          🟢 在線亂打
+      <!-- 遊戲標籤膠囊 -->
+      <div class="mt-3">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/95 border border-pink-200 text-rose-500 text-xs font-bold shadow-sm">
+          🎯 主要打一般娛樂場特戰
         </span>
       </div>
     </header>
 
     <!-- ======================================================== -->
-    <!-- 五卡平衡置中排列：1. Discord  2. Spotify  3. 哀居  4. 抖音  5. 圖奇 -->
+    <!-- 嚴格獨立 5 張卡片（電腦版上 3 下 2 置中對齊） -->
     <!-- ======================================================== -->
-    <main class="flex flex-wrap justify-center gap-5 w-full max-w-6xl">
+    <main class="flex flex-wrap justify-center gap-5 sm:gap-6 max-w-6xl w-full">
 
-      <!-- ================= 1. DISCORD 卡片 ================= -->
-      <div class="stream-glow-card card-discord-stream w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.875rem)]">
-        <div class="card-inner-surface p-5">
+      <!-- ==================== 1. DISCORD 卡片 ==================== -->
+      <article class="stream-glow-card card-discord-stream w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]">
+        <div class="card-inner-surface p-6">
           <div>
-            <!-- 狀態膠囊 -->
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-bold text-[#5865F2] bg-[#eef2ff] border border-indigo-200 shadow-sm">
+            <!-- 狀態標籤 -->
+            <div class="mb-4">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold text-[#5865f2] bg-[#eef2ff] border border-indigo-200/80">
                 <span class="relative flex h-2 w-2">
-                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
-                  <span class="relative inline-flex rounded-full h-2 w-2 bg-[#5865F2]"></span>
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#7289da] opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-[#5865f2]"></span>
                 </span>
                 <span>💬 殼貝專屬群</span>
               </span>
+            </div>
 
-              <button 
-                onclick="copyLink('https://discord.gg/uvfjk4fJEy', 'Discord 邀請連結已複製 ♡')" 
-                class="text-indigo-400 hover:text-indigo-600 p-1 rounded-full hover:bg-indigo-50 transition active:scale-90" 
-                title="複製連結"
+            <!-- 卡片頂部列：圖示 + 主標題（無副標題）+ 複製按鈕 -->
+            <div class="flex items-center justify-between gap-2.5 mb-4">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-2xl bg-[#7289da] shadow-sm flex-shrink-0 flex items-center justify-center">
+                  <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
+                  </svg>
+                </div>
+                <h2 class="text-base font-extrabold text-slate-800 truncate">𝒄𝒐𝒎𝒆 𝑩𝑨𝑪𝑲 𝒕𝒐 𝒎𝒆 ♡</h2>
+              </div>
+
+              <button
+                type="button"
+                onclick="copyLink('https://discord.gg/uvfjk4fJEy')"
+                class="flex-shrink-0 p-2 rounded-full text-indigo-400 hover:text-indigo-600 hover:bg-indigo-50 transition active:scale-90"
+                title="複製 Discord 連結"
               >
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
@@ -250,57 +266,57 @@
               </button>
             </div>
 
-            <!-- 圖示與暱稱 -->
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-12 h-12 p-2.5 rounded-2xl bg-[#5865F2] shadow-md flex-shrink-0 flex items-center justify-center">
-                <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24">
-                  <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
-                </svg>
-              </div>
-              <div class="overflow-hidden">
-                <h3 class="text-sm sm:text-base font-bold text-slate-800 truncate">𝒄𝒐𝒎𝒆 𝑩𝑨𝑪𝑲 𝒕𝒐 𝒎𝒆 ♡</h3>
-                <span class="text-xs font-semibold text-indigo-500 font-mono">discord.gg/uvfjk4fJEy</span>
-              </div>
-            </div>
-
-            <!-- 純色簡介小框框 -->
-            <div class="bg-[#eef2ff] rounded-2xl p-3.5 mb-4 border border-indigo-200/80 min-h-[78px] flex items-center justify-center">
-              <p class="text-xs sm:text-sm font-medium text-[#7289da] tracking-wide text-center">
+            <!-- 個介區塊 -->
+            <div class="bg-[#eef2ff]/80 rounded-2xl p-3.5 mb-5 border border-indigo-100 min-h-[76px] flex items-center justify-center">
+              <p class="text-xs sm:text-sm font-semibold text-[#5865f2] tracking-wide text-center">
                 玩得開心就好ㄛ 殼貝們
               </p>
             </div>
           </div>
 
-          <!-- 淺一度長春花藍按鈕 -->
-          <a 
-            href="https://discord.gg/uvfjk4fJEy" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="w-full py-2.5 px-3 rounded-2xl bg-[#7289da] hover:bg-[#5f76c9] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow-md transition flex items-center justify-center gap-1.5 active:scale-95"
+          <!-- 行動按鈕 -->
+          <a
+            href="https://discord.gg/uvfjk4fJEy"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full py-2.5 px-4 rounded-2xl bg-[#7289da] hover:bg-[#5e77d4] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow transition flex items-center justify-center gap-1.5 active:scale-95"
           >
             <span>💙 加入 Discord 伺服器 ↗</span>
           </a>
         </div>
-      </div>
+      </article>
 
-      <!-- ================= 2. SPOTIFY 卡片 ================= -->
-      <div class="stream-glow-card card-spotify-stream w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.875rem)]">
-        <div class="card-inner-surface p-5">
+      <!-- ==================== 2. SPOTIFY 卡片 ==================== -->
+      <article class="stream-glow-card card-spotify-stream w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]">
+        <div class="card-inner-surface p-6">
           <div>
-            <!-- 狀態膠囊 -->
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-bold text-emerald-600 bg-emerald-50 border border-emerald-200 shadow-sm">
+            <!-- 狀態標籤 -->
+            <div class="mb-4">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold text-emerald-600 bg-emerald-50 border border-emerald-200/80">
                 <span class="relative flex h-2 w-2">
-                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#1ed760] opacity-75"></span>
                   <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
                 </span>
                 <span>🎧 聽歌日常</span>
               </span>
+            </div>
 
-              <button 
-                onclick="copyLink('https://open.spotify.com/user/midori930813?si=KEUKVCtARtKeAM_xyoimZA&utm_source=copy-link', 'Spotify 連結已複製 ♡')" 
-                class="text-emerald-400 hover:text-emerald-600 p-1 rounded-full hover:bg-emerald-50 transition active:scale-90" 
-                title="複製連結"
+            <!-- 卡片頂部列：圖示 + 主標題（無副標題）+ 複製按鈕 -->
+            <div class="flex items-center justify-between gap-2.5 mb-4">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-2xl bg-[#1ed760] shadow-sm flex-shrink-0 flex items-center justify-center">
+                  <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                  </svg>
+                </div>
+                <h2 class="text-base font-extrabold text-slate-800 truncate">貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡</h2>
+              </div>
+
+              <button
+                type="button"
+                onclick="copyLink('https://open.spotify.com/user/midori930813?si=KEUKVCtARtKeAM_xyoimZA&utm_source=copy-link')"
+                class="flex-shrink-0 p-2 rounded-full text-emerald-500 hover:text-emerald-700 hover:bg-emerald-50 transition active:scale-90"
+                title="複製 Spotify 連結"
               >
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
@@ -308,56 +324,57 @@
               </button>
             </div>
 
-            <!-- 圖示與暱稱 -->
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-12 h-12 p-2.5 rounded-2xl bg-[#1DB954] shadow-md flex-shrink-0 flex items-center justify-center">
-                <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24">
-                  <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
-                </svg>
-              </div>
-              <div class="overflow-hidden">
-                <h3 class="text-sm sm:text-base font-bold text-slate-800 truncate">貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡</h3>
-              </div>
-            </div>
-
-            <!-- 純色簡介小框框 -->
-            <div class="bg-[#ecfdf5] rounded-2xl p-3.5 mb-4 border border-emerald-200/80 min-h-[78px] flex items-center justify-center">
-              <p class="text-xs sm:text-sm font-medium text-[#10b981] tracking-wide text-center">
-                來聽聽貝殼平常都在聽什麼歌吧 🎶
+            <!-- 個介區塊 -->
+            <div class="bg-emerald-50/80 rounded-2xl p-3.5 mb-5 border border-emerald-100 min-h-[76px] flex items-center justify-center">
+              <p class="text-xs sm:text-sm font-semibold text-emerald-600 tracking-wide text-center">
+                一起來聽貝殼的歌單吧 🎶
               </p>
             </div>
           </div>
 
-          <!-- 淺一度清新薄荷翡翠綠按鈕 -->
-          <a 
-            href="https://open.spotify.com/user/midori930813?si=KEUKVCtARtKeAM_xyoimZA&utm_source=copy-link" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="w-full py-2.5 px-3 rounded-2xl bg-[#34d399] hover:bg-[#10b981] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow-md transition flex items-center justify-center gap-1.5 active:scale-95"
+          <!-- 行動按鈕 -->
+          <a
+            href="https://open.spotify.com/user/midori930813?si=KEUKVCtARtKeAM_xyoimZA&utm_source=copy-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full py-2.5 px-4 rounded-2xl bg-[#34d399] hover:bg-[#10b981] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow transition flex items-center justify-center gap-1.5 active:scale-95"
           >
             <span>💚 前往 Spotify 聽歌 ↗</span>
           </a>
         </div>
-      </div>
+      </article>
 
-      <!-- ================= 3. INSTAGRAM 卡片 ================= -->
-      <div class="stream-glow-card card-ig-stream w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.875rem)]">
-        <div class="card-inner-surface p-5">
+      <!-- ==================== 3. INSTAGRAM 卡片 ==================== -->
+      <article class="stream-glow-card card-ig-stream w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]">
+        <div class="card-inner-surface p-6">
           <div>
-            <!-- 狀態膠囊 -->
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-bold text-pink-600 bg-pink-50 border border-pink-200 shadow-sm">
+            <!-- 狀態標籤 -->
+            <div class="mb-4">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold text-rose-500 bg-rose-50 border border-rose-200/80">
                 <span class="relative flex h-2 w-2">
-                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-pink-400 opacity-75"></span>
-                  <span class="relative inline-flex rounded-full h-2 w-2 bg-pink-500"></span>
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#fb7185] opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-rose-500"></span>
                 </span>
-                <span>💖 追蹤我</span>
+                <span>📸 笨蛋日常</span>
               </span>
+            </div>
 
-              <button 
-                onclick="copyLink('https://www.instagram.com/_yyyy_nn?psln=MTQwaG43b251MzAxcQ%3D%3D&utm_source=qr', 'IG 連結已複製 ♡')" 
-                class="text-pink-400 hover:text-pink-600 p-1 rounded-full hover:bg-pink-50 transition active:scale-90" 
-                title="複製連結"
+            <!-- 卡片頂部列：圖示 + 主標題（無副標題）+ 複製按鈕 -->
+            <div class="flex items-center justify-between gap-2.5 mb-4">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] shadow-sm flex-shrink-0 flex items-center justify-center">
+                  <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                  </svg>
+                </div>
+                <h2 class="text-base font-extrabold text-slate-800 truncate">貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡</h2>
+              </div>
+
+              <button
+                type="button"
+                onclick="copyLink('https://www.instagram.com/_yyyy_nn/')"
+                class="flex-shrink-0 p-2 rounded-full text-rose-400 hover:text-rose-600 hover:bg-rose-50 transition active:scale-90"
+                title="複製 Instagram 連結"
               >
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
@@ -365,60 +382,60 @@
               </button>
             </div>
 
-            <!-- 圖示與暱稱 -->
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-12 h-12 p-2.5 rounded-2xl bg-[#fb7185] shadow-md flex-shrink-0 flex items-center justify-center">
-                <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24">
-                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                </svg>
-              </div>
-              <div class="overflow-hidden">
-                <h3 class="text-sm sm:text-base font-bold text-slate-800 truncate">貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡</h3>
-                <span class="text-xs font-semibold text-rose-500 font-mono">@_yyyy_nn</span>
-              </div>
-            </div>
-
-            <!-- 純色簡介小框框 -->
-            <div class="bg-[#fff1f2] rounded-2xl p-3.5 mb-4 border border-pink-200/80 min-h-[78px] flex flex-col justify-center">
-              <p class="text-xs font-medium text-[#fb7185] tracking-wide mb-0.5">
+            <!-- 雙行個介區塊 -->
+            <div class="bg-[#fff1f2] rounded-2xl p-3.5 mb-5 border border-rose-100 min-h-[76px] flex flex-col justify-center text-center">
+              <p class="text-xs font-semibold text-[#fb7185] tracking-wide mb-0.5">
                 愛一個人就應該只愛一個人
               </p>
-              <p class="text-xs sm:text-sm font-normal text-[#fb7185] tracking-wider leading-relaxed">
+              <p class="text-sm sm:text-base italic font-cursive text-[#fb7185] tracking-wider leading-snug">
                 𝒞𝒽𝑒𝓇𝒾𝓈𝒽 𝓉𝒽𝑒 𝓅𝓇𝑒𝓈𝑒𝓃𝓉 𝓂𝑜𝓂𝑒𝓃𝓉
               </p>
             </div>
           </div>
 
-          <!-- 淺一度甜美草莓粉按鈕 -->
-          <a 
-            href="https://www.instagram.com/_yyyy_nn?psln=MTQwaG43b251MzAxcQ%3D%3D&utm_source=qr" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="w-full py-2.5 px-3 rounded-2xl bg-[#ff75a0] hover:bg-[#ff5d8f] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow-md transition flex items-center justify-center gap-1.5 active:scale-95"
+          <!-- 行動按鈕 -->
+          <a
+            href="https://www.instagram.com/_yyyy_nn/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full py-2.5 px-4 rounded-2xl bg-[#fb7185] hover:bg-[#f43f5e] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow transition flex items-center justify-center gap-1.5 active:scale-95"
           >
             <span>💖 前往 Instagram 追蹤 ↗</span>
           </a>
         </div>
-      </div>
+      </article>
 
-      <!-- ================= 4. TIKTOK 卡片 ================= -->
-      <div class="stream-glow-card card-tiktok-stream w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.875rem)]">
-        <div class="card-inner-surface p-5">
+      <!-- ==================== 4. TIKTOK 卡片 ==================== -->
+      <article class="stream-glow-card card-tiktok-stream w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]">
+        <div class="card-inner-surface p-6">
           <div>
-            <!-- 狀態膠囊 -->
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-bold text-slate-800 bg-slate-100 border border-slate-200 shadow-sm">
+            <!-- 狀態標籤 -->
+            <div class="mb-4">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold text-slate-700 bg-slate-100 border border-slate-200/90">
                 <span class="relative flex h-2 w-2">
                   <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-slate-500 opacity-75"></span>
-                  <span class="relative inline-flex rounded-full h-2 w-2 bg-slate-800 shadow-[0_0_8px_rgba(0,0,0,0.4)]"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-slate-800"></span>
                 </span>
                 <span>🎮 特戰開台</span>
               </span>
+            </div>
 
-              <button 
-                onclick="copyLink('https://www.tiktok.com/@back00001234?is_from_webapp=1&sender_device=pc', 'TikTok 連結已複製 ♡')" 
-                class="text-slate-400 hover:text-slate-700 p-1 rounded-full hover:bg-slate-100 transition active:scale-90" 
-                title="複製連結"
+            <!-- 卡片頂部列：圖示 + 主標題（無副標題）+ 複製按鈕 -->
+            <div class="flex items-center justify-between gap-2.5 mb-4">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-2xl bg-[#18181b] shadow-sm flex-shrink-0 flex items-center justify-center">
+                  <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.24 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                  </svg>
+                </div>
+                <h2 class="text-base font-extrabold text-slate-800 truncate">貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡</h2>
+              </div>
+
+              <button
+                type="button"
+                onclick="copyLink('https://www.tiktok.com/@back00001234')"
+                class="flex-shrink-0 p-2 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition active:scale-90"
+                title="複製 TikTok 連結"
               >
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
@@ -426,57 +443,57 @@
               </button>
             </div>
 
-            <!-- 圖示與暱稱 -->
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-12 h-12 p-2.5 rounded-2xl bg-[#111217] shadow-md flex-shrink-0 flex items-center justify-center">
-                <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24">
-                  <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.24 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
-                </svg>
-              </div>
-              <div class="overflow-hidden">
-                <h3 class="text-sm sm:text-base font-bold text-slate-800 truncate">貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡</h3>
-                <span class="text-xs font-semibold text-slate-500 font-mono">@back00001234</span>
-              </div>
-            </div>
-
-            <!-- 純色簡介小框框 -->
-            <div class="bg-[#f8fafc] rounded-2xl p-3.5 mb-4 border border-slate-200/80 min-h-[78px] flex items-center justify-center">
-              <p class="text-xs sm:text-sm font-medium text-[#111217] tracking-wide text-center">
+            <!-- 個介區塊 -->
+            <div class="bg-slate-50 rounded-2xl p-3.5 mb-5 border border-slate-200/80 min-h-[76px] flex items-center justify-center">
+              <p class="text-xs sm:text-sm font-semibold text-[#334155] tracking-wide text-center">
                 追蹤我 帶你吃好多瓜
               </p>
             </div>
           </div>
 
-          <!-- 淺一度石墨霧黑按鈕 -->
-          <a 
-            href="https://www.tiktok.com/@back00001234?is_from_webapp=1&sender_device=pc" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="w-full py-2.5 px-3 rounded-2xl bg-[#2d333b] hover:bg-[#1f242c] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow-md transition flex items-center justify-center gap-1.5 active:scale-95"
+          <!-- 行動按鈕 -->
+          <a
+            href="https://www.tiktok.com/@back00001234"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full py-2.5 px-4 rounded-2xl bg-[#3f3f46] hover:bg-[#27272a] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow transition flex items-center justify-center gap-1.5 active:scale-95"
           >
-            <span>🖤 前往 TikTok 觀看 ↗</span>
+            <span>🖤 前往 TikTok 追蹤 ↗</span>
           </a>
         </div>
-      </div>
+      </article>
 
-      <!-- ================= 5. TWITCH 卡片 ================= -->
-      <div class="stream-glow-card card-twitch-stream w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.875rem)]">
-        <div class="card-inner-surface p-5">
+      <!-- ==================== 5. TWITCH 卡片 ==================== -->
+      <article class="stream-glow-card card-twitch-stream w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]">
+        <div class="card-inner-surface p-6">
           <div>
-            <!-- 狀態膠囊 -->
-            <div class="flex items-center justify-between mb-4">
-              <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-bold text-purple-600 bg-purple-50 border border-purple-200 shadow-sm">
+            <!-- 狀態標籤 -->
+            <div class="mb-4">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold text-purple-600 bg-purple-50 border border-purple-200/80">
                 <span class="relative flex h-2 w-2">
-                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-purple-400 opacity-75"></span>
-                  <span class="relative inline-flex rounded-full h-2 w-2 bg-purple-500"></span>
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#a855f7] opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-purple-600"></span>
                 </span>
                 <span>👾 圖奇圖奇</span>
               </span>
+            </div>
 
-              <button 
-                onclick="copyLink('https://twitch.tv/back00001234', 'Twitch 連結已複製 ♡')" 
-                class="text-purple-400 hover:text-purple-600 p-1 rounded-full hover:bg-purple-50 transition active:scale-90" 
-                title="複製連結"
+            <!-- 卡片頂部列：圖示 + 主標題（無副標題）+ 複製按鈕 -->
+            <div class="flex items-center justify-between gap-2.5 mb-4">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-2xl bg-[#9146ff] shadow-sm flex-shrink-0 flex items-center justify-center">
+                  <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2.149 0l-1.612 4.119v16.8h5.602v3.081h3.095l3.1-3.081h4.637l6.029-6.029V0zm18.397 13.916l-3.605 3.605h-5.097l-3.097 3.094v-3.094H4.551V2.015h15.995zM15.452 5.093h2.003v6.029h-2.003zm-5.006 0h2.003v6.029h-2.003z"/>
+                  </svg>
+                </div>
+                <h2 class="text-base font-extrabold text-slate-800 truncate">貝殼1234</h2>
+              </div>
+
+              <button
+                type="button"
+                onclick="copyLink('https://www.twitch.tv/back00001234')"
+                class="flex-shrink-0 p-2 rounded-full text-purple-400 hover:text-purple-600 hover:bg-purple-50 transition active:scale-90"
+                title="複製 Twitch 連結"
               >
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
@@ -484,91 +501,73 @@
               </button>
             </div>
 
-            <!-- 圖示與暱稱 -->
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-12 h-12 p-2.5 rounded-2xl bg-[#9146FF] shadow-md flex-shrink-0 flex items-center justify-center">
-                <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24">
-                  <path d="M2.149 0l-1.612 4.119v16.8h5.602v3.081h3.095l3.1-3.081h4.637l6.029-6.029V0zm18.397 13.916l-3.605 3.605h-5.097l-3.097 3.094v-3.094H4.551V2.015h15.995zM15.452 5.093h2.003v6.029h-2.003zm-5.006 0h2.003v6.029h-2.003z"/>
-                </svg>
-              </div>
-              <div class="overflow-hidden">
-                <h3 class="text-sm sm:text-base font-bold text-slate-800 truncate">貝殼1234</h3>
-                <span class="text-xs font-semibold text-purple-500 font-mono">twitch.tv/back00001234</span>
-              </div>
-            </div>
-
-            <!-- 純色簡介小框框 -->
-            <div class="bg-[#faf5ff] rounded-2xl p-3.5 mb-4 border border-purple-200/80 min-h-[78px] flex items-center justify-center">
-              <p class="text-xs sm:text-sm font-medium text-[#a855f7] tracking-wide text-center">
+            <!-- 個介區塊 -->
+            <div class="bg-[#faf5ff] rounded-2xl p-3.5 mb-5 border border-purple-100 min-h-[76px] flex items-center justify-center">
+              <p class="text-xs sm:text-sm font-semibold text-[#9333ea] tracking-wide text-center">
                 先幫主播追蹤一下圖奇
               </p>
             </div>
           </div>
 
-          <!-- 淺一度薰衣草紫按鈕 -->
-          <a 
-            href="https://twitch.tv/back00001234" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="w-full py-2.5 px-3 rounded-2xl bg-[#a87ffb] hover:bg-[#9663fa] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow-md transition flex items-center justify-center gap-1.5 active:scale-95"
+          <!-- 行動按鈕 -->
+          <a
+            href="https://www.twitch.tv/back00001234"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full py-2.5 px-4 rounded-2xl bg-[#a87ffb] hover:bg-[#9362fa] text-white font-bold text-xs tracking-wider shadow-sm hover:shadow transition flex items-center justify-center gap-1.5 active:scale-95"
           >
             <span>💜 前往 Twitch 看台 ↗</span>
           </a>
         </div>
-      </div>
+      </article>
 
     </main>
   </div>
 
-  <!-- 底部版權聲明 -->
-  <footer class="relative z-10 py-6 text-center text-xs font-medium text-pink-400/80">
-    &copy; back00001234 &bull; 貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡ &bull; 殼貝專屬傳送門
+  <!-- 底部版權列 -->
+  <footer class="py-6 text-center text-xs font-semibold text-pink-400/80">
+    &copy; 貝殼ど⁰̷̴͈꒨⁰̷̴͈う♡ &bull; 殼貝專屬傳送門
   </footer>
 
-  <!-- 複製提示吐司 (Toast) -->
-  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-slate-900/95 text-white px-5 py-2.5 rounded-full text-xs font-semibold shadow-2xl backdrop-blur-md opacity-0 pointer-events-none transition duration-300 transform translate-y-3 z-50 border border-white/10"></div>
+  <!-- 複製成功提示吐司 -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-slate-900/95 text-white px-5 py-2.5 rounded-full text-xs font-bold shadow-xl opacity-0 pointer-events-none transition-all duration-300 translate-y-3 z-50 border border-white/10"
+  >
+    已複製連結到剪貼簿 ✨
+  </div>
 
   <script>
-    function copyLink(url, message) {
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(url).then(() => {
-          showToast(message);
-        }).catch(() => {
-          fallbackCopy(url, message);
-        });
-      } else {
-        fallbackCopy(url, message);
-      }
-    }
-
-    function fallbackCopy(text, message) {
-      const el = document.createElement("textarea");
-      el.value = text;
-      el.style.position = "fixed";
-      el.style.left = "-9999px";
+    function copyLink(url) {
+      const el = document.createElement('textarea');
+      el.value = url;
+      el.setAttribute('readonly', '');
+      el.style.position = 'fixed';
+      el.style.left = '-9999px';
       document.body.appendChild(el);
-      el.focus();
       el.select();
       try {
         document.execCommand('copy');
-        showToast(message);
+        showToast('已複製連結到剪貼簿 ✨');
       } catch (err) {
-        showToast('請手動複製連結');
+        showToast('複製失敗，請手動複製');
       }
       document.body.removeChild(el);
     }
 
     let toastTimer = null;
-    function showToast(text) {
+    function showToast(message) {
       const toast = document.getElementById('toast');
-      toast.textContent = text;
-      toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-3');
       toast.classList.add('opacity-100', 'translate-y-0');
-      
+
       if (toastTimer) clearTimeout(toastTimer);
       toastTimer = setTimeout(() => {
         toast.classList.remove('opacity-100', 'translate-y-0');
-        toast.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+        toast.classList.add('opacity-0', 'translate-y-3');
       }, 2200);
     }
   </script>
