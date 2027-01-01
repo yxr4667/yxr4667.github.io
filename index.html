@@ -283,6 +283,7 @@
 
           <!-- 行動按鈕 -->
           <a
+            id="link-discord"
             href="#"
             target="_blank"
             rel="noopener noreferrer"
@@ -341,6 +342,7 @@
 
           <!-- 行動按鈕 -->
           <a
+            id="link-spotify"
             href="#"
             target="_blank"
             rel="noopener noreferrer"
@@ -402,6 +404,7 @@
 
           <!-- 行動按鈕 -->
           <a
+            id="link-instagram"
             href="#"
             target="_blank"
             rel="noopener noreferrer"
@@ -460,6 +463,7 @@
 
           <!-- 行動按鈕 -->
           <a
+            id="link-tiktok"
             href="#"
             target="_blank"
             rel="noopener noreferrer"
@@ -518,6 +522,7 @@
 
           <!-- 行動按鈕 -->
           <a
+            id="link-twitch"
             href="#"
             target="_blank"
             rel="noopener noreferrer"
@@ -547,11 +552,27 @@
   </div>
 
   <script>
+    // 平台真實連結設定（頁面載入時自動綁定至各卡片按鈕與複製功能）
+    const PLATFORM_DESTINATIONS = {
+      discord: atob('aHR0cHM6Ly9kaXNjb3JkLmdnL3V2ZmprNGZKRXk='),
+      spotify: atob('aHR0cHM6Ly9vcGVuLnNwb3RpZnkuY29tL3VzZXIvbWlkb3JpOTMwODEzP3NpPUtFVUtWQ3RBUnRLZUFNX3h5b2ltWkEmdXRtX3NvdXJjZT1jb3B5LWxpbms='),
+      instagram: atob('aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9feXl5eV9ubg=='),
+      tiktok: atob('aHR0cHM6Ly93d3cudGlrdG9rLmNvbS9AYmFjazAwMDAxMjM0'),
+      twitch: atob('aHR0cHM6Ly93d3cudHdpdGNoLnR2L2JhY2swMDAwMTIzNA==')
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      Object.entries(PLATFORM_DESTINATIONS).forEach(([key, url]) => {
+        const anchor = document.getElementById(`link-${key}`);
+        if (anchor) {
+          anchor.href = url;
+        }
+      });
+    });
+
     // 複製連結並顯示提示訊息（支援 iFrame 安全複製）
     function copyCardLink(platform) {
-      const card = event.currentTarget.closest('article');
-      const linkEl = card ? card.querySelector('a') : null;
-      const urlToCopy = linkEl ? linkEl.href : window.location.href;
+      const urlToCopy = PLATFORM_DESTINATIONS[platform] || window.location.href;
 
       const el = document.createElement('textarea');
       el.value = urlToCopy;
